@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<edges>
+    <edge id='A0A1' from='A0' to='A1' numLanes='1' speed='13.89'/>
+    <edge id='A1A0' from='A1' to='A0' numLanes='1' speed='13.89'/>
+    <edge id='B0B1' from='B0' to='B1' numLanes='1' speed='13.89'/>
+    <edge id='B1B0' from='B1' to='B0' numLanes='1' speed='13.89'/>
+    <edge id='A0B0' from='A0' to='B0' numLanes='1' speed='13.89'/>
+    <edge id='B0A0' from='B0' to='A0' numLanes='1' speed='13.89'/>
+    <edge id='A1B1' from='A1' to='B1' numLanes='1' speed='13.89'/>
+    <edge id='B1A1' from='B1' to='A1' numLanes='1' speed='13.89'/>
+</edges>
